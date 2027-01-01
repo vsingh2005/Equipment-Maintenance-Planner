@@ -2,7 +2,7 @@
 
 Plan inspections and repairs for manufacturing equipment and track downtime and parts.
 
-Current version: `v0.2.0`
+Current version: `v0.3.0`
 
 ## Status
 
@@ -19,6 +19,7 @@ Tests: `python -m pytest -q`. Lint: `python -m ruff check src tests`.
 |---|---|---|---|
 | v0.1.0 | 2026-12-03 | 3 commits | Initial foundation API and workspace |
 | v0.2.0 | 2026-12-18 | 12 commits | Add Store context manager lifecycle and create_server factory |
+| v0.3.0 | 2027-01-01 | 12 commits | Add Store.export_csv and GET /api/<resource>/export endpoint |
 
 ## Longer-term product work
 
